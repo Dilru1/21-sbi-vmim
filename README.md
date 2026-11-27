@@ -24,7 +24,7 @@
 
 This repository contains the code for the paper
 
-> **Optimal information compression for inference on the 21 cm signal from the Epoch of Reionisation**<br>
+> **Optimal informsdssssssssssssssssssssssssation compression for inference on the 21 cm signal from the Epoch of Reionisation**<br>
 > Dilruwan, Benoit, David — LUX, Observatoire de Paris, Université PSL .. <br>
 > *Astronomy & Astrophysics*, in preparation
 
